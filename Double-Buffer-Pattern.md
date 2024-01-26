@@ -35,4 +35,6 @@ In short, the Double Buffer pattern ensures that your website is like a 24/7 ope
 
 [Diagram Markup](https://github.com/zlewis48/DevTips/blob/main/WebSequenceDiagrams/Double%20Buffer%20Pattern%20in%20Data%20Caching)
 
-### This strategy is effective in scenarios where you need to ensure high availability and minimize the impact of data refresh or update operations on client access. It's particularly useful in high-traffic applications where data consistency and minimal downtime are critical.
+***
+
+This strategy is effective in scenarios where you need to ensure high availability and minimize the impact of data refresh or update operations on client access. It's particularly useful in high-traffic applications where data consistency and minimal downtime are critical.
