@@ -36,7 +36,7 @@ This asynchronous fetching strategy is especially useful in scenarios where:
 
 Adopting a client-driven approach to handle asynchronous operations and data fetching offers a path to creating applications that are not only more efficient and scalable but also provide a superior user experience. By judiciously applying this strategy, developers can build web and mobile applications that stand out for their responsiveness and reliability, even in the face of demanding operations or challenging network conditions. This user-centric approach aligns with modern expectations for dynamic, seamless digital experiences, making it a valuable strategy in the contemporary development landscape.
 
-![image](https://github.com/zlewis48/DevTips/assets/52800445/fcc5bc7a-4660-4ff6-a814-9c677008b14a)
+![image](https://github.com/zlewis48/DevTips/assets/52800445/fa8d0c8d-8055-49a3-82fc-b221587ed01a)
 
 [Diagram Markup](https://github.com/zlewis48/DevTips/blob/main/WebSequenceDiagrams/ClientDrivenAsynchronousFetching)
 
