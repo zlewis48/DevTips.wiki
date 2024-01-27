@@ -25,3 +25,17 @@ Important Considerations:
 ![image](https://github.com/zlewis48/DevTips/assets/52800445/aeb4cc87-79c8-436a-a151-f1161d6e11e0)
 
 [Diagram Markup](https://github.com/zlewis48/DevTips/blob/main/WebSequenceDiagrams/ServerSideSynchronousWrapperOverAsynchronousApiWithPolling)
+
+This sequence diagram represents the following steps:
+
+1. The client sends a synchronous request to the Sync API.
+
+2. The Sync API initiates an asynchronous task by contacting the Async API and then receives an acknowledgment.
+
+3. The Sync API enters a polling loop, periodically checking the status of the task with the Async API.
+
+4. Once the Async API indicates that the task is complete, the Sync API requests the result.
+
+5. The Async API sends the result back to the Sync API.
+
+6. Finally, the Sync API sends the response back to the client.
