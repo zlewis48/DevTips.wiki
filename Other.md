@@ -1,0 +1,1 @@
+* [Pros and Cons of Adopting UUID GUID for Resource Identification](https://github.com/zlewis48/DevTips/wiki/Pros-and-Cons-of-Adopting-UUID-GUID-for-Resource-Identification)
